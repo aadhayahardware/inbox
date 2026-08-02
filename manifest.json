@@ -1,0 +1,27 @@
+{
+  "name": "Aadhaya Inbox — Shared WhatsApp Inbox",
+  "short_name": "Aadhaya Inbox",
+  "description": "Aadhaya Locks & Fittings ka shared team inbox. Ek WhatsApp number (+91 81538 88813), poori team, 15 devices.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#008069",
+  "theme_color": "#008069",
+  "lang": "en-IN",
+  "categories": ["business", "productivity"],
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-maskable.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
